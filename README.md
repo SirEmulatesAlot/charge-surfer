@@ -9,7 +9,7 @@ Android app for the **AYN Odin 2 Portal** that automatically stops charging at a
 
 ## Install (no root, no ADB, no PC)
 
-1. Download the latest APK from [Releases](../../releases) and install it (allow "Install unknown apps" if prompted).
+1. Download the latest APK from [`releases/`](releases/) (latest is `v1.1.1`) and install it (allow "Install unknown apps" if prompted).
 2. Open it once, allow Notifications (Android 13+), set the limit, and enable Charge Surfer.
 3. (Optional) Add the "Charge Surfer" Quick Settings tile for one-tap control.
 
@@ -31,7 +31,7 @@ Turn Charge Surfer OFF (tile / notification "Turn off" / in-app switch) to resto
 
 ## Releases
 
-See [Releases](../../releases) for APKs and per-version notes. Signing keystore is kept private (not in this repo).
+See the [`releases/`](releases/) folder for APKs and per-version notes (v1.0.0–v1.1.1). Signing keystore is kept private (not in this repo).
 
 ## License
 
