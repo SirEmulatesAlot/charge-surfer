@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="Charge Surfer icon" width="128" />
+  <img src="assets/icon-circle.png" alt="Charge Surfer icon" width="128" />
 </p>
 
 # Charge Surfer

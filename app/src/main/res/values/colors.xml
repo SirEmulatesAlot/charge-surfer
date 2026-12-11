@@ -13,6 +13,6 @@
     <color name="danger">#B54A4A</color>
 
     <color name="state_surfing">#2FA66A</color>
-    <color name="state_charging">#2F8FDD</color>
+    <color name="state_charging">#E8892B</color>
     <color name="state_idle">#6B7C87</color>
 </resources>
