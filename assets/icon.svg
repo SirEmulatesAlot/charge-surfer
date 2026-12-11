@@ -4,7 +4,6 @@
       <path d="M41,33 h8 v-3 h10 v3 h8 a3,3 0 0 1 3,3 v42 a3,3 0 0 1 -3,3 h-26 a3,3 0 0 1 -3,-3 v-42 a3,3 0 0 1 3,-3 z"/>
     </clipPath>
   </defs>
-  <rect x="0" y="0" width="108" height="108" rx="24" fill="#167A96"/>
   <!-- Battery body + terminal -->
   <path fill="#EDF9FC" d="M41,33 h8 v-3 h10 v3 h8 a3,3 0 0 1 3,3 v42 a3,3 0 0 1 -3,3 h-26 a3,3 0 0 1 -3,-3 v-42 a3,3 0 0 1 3,-3 z"/>
   <g clip-path="url(#batteryClip)">
