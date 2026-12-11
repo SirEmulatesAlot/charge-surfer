@@ -1,0 +1,21 @@
+# Build outputs
+/build/
+/*/build/
+/build_manual/
+/.gradle/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# OS / junk
+.DS_Store
+Thumbs.db
+*.idsig
+
+# Signing (KEEP PRIVATE - never commit)
+release/
+*.keystore
+*.jks
+keystore.properties

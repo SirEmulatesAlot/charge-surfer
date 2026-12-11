@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Charge Surfer</string>
+    <string name="tile_label">Charge Surfer</string>
+    <string name="tagline">Surf your charge. Save your battery.</string>
+    <string name="enable_title">Charge surfing</string>
+    <string name="enable_desc">Automatically pause/resume charging at your limit.</string>
+    <string name="limit_label">Charge limit (%)</string>
+    <string name="limit_hint">Tap the percent to type a number.</string>
+    <string name="status_title">Status</string>
+    <string name="apply_now">Apply changes</string>
+    <string name="open_settings_hint">Tip: Add the “Charge Surfer” Quick Settings tile for one-tap control. Long-press the tile to open these settings.</string>
+    <string name="perm_note">No root / no ADB needed on supported AYN Odin devices. Normal permissions only.</string>
+    <string name="range_note">Pauses at the limit (surfs on external power). Resumes after a small drop or when you plug back in. Range 20–100%.</string>
+    <string name="stay_alive_title">Stay alive (optional)</string>
+    <string name="stay_alive_desc">If your device kills the service when you clear/swipe apps away, enable this Accessibility service. It does not read your screen or control input — it only keeps Charge Surfer running.</string>
+    <string name="stay_alive_button">Open Accessibility setting</string>
+    <string name="stay_alive_status_off">Off (use this only if needed)</string>
+    <string name="stay_alive_status_on">On</string>
+    <string name="stay_alive_accessibility_desc">Optional keep-alive for Charge Surfer. Does not read screen content or control input. Keeps the battery limit service running on devices that kill background apps.</string>
+</resources>

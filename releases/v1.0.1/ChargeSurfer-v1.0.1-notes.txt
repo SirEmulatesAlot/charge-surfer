@@ -1,0 +1,41 @@
+Charge Surfer v1.0.1 - Release Notes
+====================================
+
+APK: ChargeSurfer-v1.0.1.apk
+Date: 2026-12-04
+Target: AYN Odin 2 Portal (O2P-first), Android 13+
+
+Summary
+-------
+Polish/UX fix release based on v1.0.0 feedback.
+
+Changes since v1.0.0
+--------------------
+- Fixed Android "built for an older version of Android" install warning by
+  declaring proper min/target SDK (minSdk 29, targetSdk 34).
+- Fixed enable toggle clarity: visible ON/OFF track/thumb colors and explicit
+  ON/OFF label (no more greyed-out look).
+- Fixed status messaging when not plugged in (plug-aware):
+  - Plugged in, under max: "Charging to 85% — now 82%"
+  - Plugged in, paused:    "Paused at 86% — resumes at 75% (plugged in)"
+  - On battery, under max: "On battery: 82% — will charge to 85% when plugged in"
+  - On battery, paused:    "On battery: 86% — paused until 75%"
+- Status-bar notification icon is now state-aware while enabled:
+  bolt = charging to limit, pause = paused/holding, wave = on battery/waiting.
+  (Android does not allow a separate custom system icon; the foreground-service
+  notification icon is used.)
+
+Unchanged
+---------
+- Surf-only min/max control (no charge-speed control).
+- No root / no ADB / no PC required.
+- QS tile, boot auto-start, persistent notification, reversible uninstall.
+
+Install / permissions
+---------------------
+- Sideload APK, allow Notifications (Android 13+).
+- No Files/Photos/Media permissions requested.
+
+Reversible
+----------
+Turn Charge Surfer OFF before uninstalling to restore normal charging.

@@ -1,0 +1,36 @@
+Charge Surfer v1.0.0 - Release Notes
+====================================
+
+APK: ChargeSurfer-v1.0.0.apk
+Date: 2026-12-04
+Target: AYN Odin 2 Portal (O2P-first), Android 13+
+
+Summary
+-------
+Initial release. Simple charge "surfing" (min/max) to reduce battery aging.
+No root, no ADB, no PC connection required.
+
+Features
+--------
+- Pause charging at max %, resume at min % (defaults: 85 / 75).
+- Configurable min/max limits (safe range 5-100%, minimum 5% gap).
+- Foreground service with persistent status notification.
+- Quick Settings tile ("Charge Surfer") toggle; long-press opens settings.
+- Auto-start on boot when enabled.
+- Charges at device's normal rate (no charge-speed control).
+- Uses AYN PServerBinder (same on-device method as OdinTools).
+
+Known issues / feedback from testing
+------------------------------------
+- Android may show "built for an older version of Android" install warning.
+- Enable toggle appears greyed out/unclear (works when tapped).
+- Status message can say "Charging to 85%" even when not plugged in.
+
+Install / permissions
+---------------------
+- Sideload APK, allow Notifications (Android 13+).
+- No Files/Photos/Media permissions requested.
+
+Reversible
+----------
+Turn Charge Surfer OFF before uninstalling to restore normal charging.

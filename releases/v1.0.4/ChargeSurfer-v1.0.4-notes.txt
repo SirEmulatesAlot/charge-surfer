@@ -1,0 +1,12 @@
+Charge Surfer v1.0.4 (2026-12-04)
+
+What changed
+- Another attempt at the swipe-away issue (service disappears when app is swiped away from Recents).
+  - onTaskRemoved() now tries an immediate restart (startForegroundService) AND schedules an alarm backup restart.
+  - Uses getForegroundService() PendingIntent (O+) and inexact alarm (no exact-alarm permission).
+
+Known / needs device confirmation
+- If the service still dies on swipe-away on O2P, this is likely device/OS task-manager behavior (some firmwares kill the whole app process when the task is removed). The QS tile can remain ON because it reflects saved "enabled" state, not a live service.
+- "Force stop" from Android App Info will always stop it until reopened (normal Android).
+
+No root / no ADB / no PC.

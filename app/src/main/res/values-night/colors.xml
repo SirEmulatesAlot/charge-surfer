@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#11181D</color>
+    <color name="card">#1B252C</color>
+    <color name="primary">#4FAED6</color>
+    <color name="primary_dark">#2A6E8B</color>
+    <color name="text">#E8F0F4</color>
+    <color name="muted">#A6B5C0</color>
+    <color name="accent">#7FE3C2</color>
+    <color name="danger">#E07A7A</color>
+
+    <color name="state_surfing">#53C98A</color>
+    <color name="state_charging">#63B3F3</color>
+    <color name="state_idle">#A6B5C0</color>
+</resources>

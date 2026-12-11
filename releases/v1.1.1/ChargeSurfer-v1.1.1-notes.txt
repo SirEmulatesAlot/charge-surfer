@@ -1,0 +1,14 @@
+Charge Surfer v1.1.1 (2026-12-05)
+
+What changed
+- Status-bar icons redrawn as a vertical battery (variant 2), similar to the launcher icon:
+  tall body + top terminal nub, sized to fill the 24dp status icon canvas.
+  - Surfing: battery + wave.
+  - Charging: battery + bolt.
+  - Idle: battery + neutral bar.
+- Charging accent color is ORANGE (notification shade color). Surfing stays GREEN.
+- Quick Settings tile subtitle now shows the live state word:
+  - "Surfing", "Charging", or "On battery" (or "Off" when disabled).
+
+No functional charging changes; same hybrid keep-alive design as v1.1.0.
+No root / no ADB / no PC. O2P/AYN PServerBinder-based control.

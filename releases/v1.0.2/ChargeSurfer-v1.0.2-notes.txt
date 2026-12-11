@@ -1,0 +1,23 @@
+Charge Surfer v1.0.2 (2026-12-04)
+
+What changed
+- Fixed service/notification disappearing when the app was swiped away from Recents.
+  - Service now schedules a restart in onTaskRemoved() when enabled.
+  - onDestroy() also attempts a restart when enabled (best-effort).
+- Added auto-restart on app update (MY_PACKAGE_REPLACED) so the service comes back if it was enabled.
+- Settings now warns when Notification permission is OFF (Android 13+ needs it for the persistent status notification).
+
+Behavior notes (important)
+- This is the intended “Key Mapper-like” behavior for a normal swipe-away from Recents.
+- If you Force stop the app from Android App Info, Android will keep it stopped until you open it again (normal Android rule).
+- If the system battery-optimizes/kills background services aggressively, behavior can vary by device/firmware.
+
+Compatibility / requirements
+- No root, no ADB, no PC required.
+- Uses AYN PServerBinder system controls (same family as OdinTools charge separation). Designed for AYN Odin 2 Portal; may work on similar AYN devices (e.g. Odin 3 Portal) if the same service exists. Other handhelds likely need a different method.
+- Requires Notifications permission for the persistent status notification.
+
+Install
+- Install the APK on device.
+- Allow Notifications.
+- Enable Charge Surfer (app or Quick Settings tile).

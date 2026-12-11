@@ -1,0 +1,15 @@
+Charge Surfer v1.0.5 (2026-12-04)
+
+What changed
+- Settings activity is now excluded from Recents (excludeFromRecents + separate task). 
+  This avoids the case where swiping the Settings app away from Recents kills the service on some devices/firmwares.
+- Service still includes swipe-away restart handling (onTaskRemoved immediate restart + alarm backup) and START_STICKY as best-effort protection.
+
+How to use
+- Open Charge Surfer, set limits, enable. You can leave/close it; the service/notification keeps running.
+- Use the Quick Settings tile to toggle ON/OFF.
+- Toggling OFF restores normal charging.
+
+Notes
+- "Force stop" from Android App Info will still stop it until reopened (normal Android).
+- No root / no ADB / no PC. O2P/AYN PServerBinder-based control.

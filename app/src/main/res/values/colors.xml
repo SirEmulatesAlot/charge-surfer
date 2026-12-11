@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#167A96</color>
+
+    <!-- Light defaults (overridden in values-night) -->
+    <color name="bg">#F6FAFC</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="primary">#1E6C93</color>
+    <color name="primary_dark">#124A66</color>
+    <color name="text">#18242C</color>
+    <color name="muted">#5A6A75</color>
+    <color name="accent">#7FE3C2</color>
+    <color name="danger">#B54A4A</color>
+
+    <color name="state_surfing">#2FA66A</color>
+    <color name="state_charging">#2F8FDD</color>
+    <color name="state_idle">#6B7C87</color>
+</resources>
