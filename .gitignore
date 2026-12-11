@@ -19,3 +19,4 @@ release/
 *.keystore
 *.jks
 keystore.properties
+build_manual_test/
