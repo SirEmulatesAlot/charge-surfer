@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon-512.png" alt="Charge Surfer icon" width="128" />
+</p>
+
 # Charge Surfer
 
 Android app for the **AYN Odin 2 Portal** that automatically stops charging at a set limit, so the battery doesn't sit at 100% while plugged in.
