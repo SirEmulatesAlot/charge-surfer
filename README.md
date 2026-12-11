@@ -35,7 +35,7 @@ Turn Charge Surfer OFF (tile / notification "Turn off" / in-app switch) to resto
 
 ## Releases
 
-See the [`releases/`](releases/) folder for APKs and per-version notes (v1.0.0–v1.1.1). Signing keystore is kept private (not in this repo).
+Latest: **v1.1.1** (see the [`releases/`](releases/) folder for APK + notes). Signing keystore is kept private (not in this repo).
 
 ## License
 
